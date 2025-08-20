@@ -1,0 +1,40 @@
+{
+    "manifest_version": 3,
+    "name": "Multi URL Opener In Single Tab",
+    "description": "Open multiple URLs in new tabs with a single click. This extention removes X-Frame-Options and csp headers to allow embedding of any URL in an iframe. (User Responisibly - Iframe Unlocker (Local))",
+    "version": "1.0",
+    "permissions":[
+        "tabs",
+        "activeTab",
+        "scripting",
+        "contextMenus",
+        "webRequest",
+        "declarativeNetRequest",
+        "declarativeNetRequestFeedback",
+        "storage"
+    ],
+    "host_permissions": [
+        "*://*/*",
+        "<all_urls>"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Multi URL Opener In Single Tab",
+        "default_icon": {
+            "16": "myPhoto.png",
+            "48": "myPhoto.png",
+            "128": "myPhoto.png"
+        },
+        "default_area": "action"
+    },
+    "declarative_net_request": {
+        "rule_resources": [
+            {
+                "id": "remove_headers",
+                "enabled": true,
+                "path": "rules/remove_headers.json"
+            }
+        ]
+    }
+    
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Multi URL Opener In Single Tab</title>
+    <style>
+      body { font-family: system-ui, sans-serif; min-width: 260px; padding: 14px; }
+      .row { display: flex; align-items: center; gap: 10px; }
+      .hint { font-size: 12px; opacity: 0.8; margin-top: 10px; }
+      button { padding: 8px 10px; border: 0; border-radius: 10px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <h3>OpenMultipleUrlInOneTab</h3>
+    <div class="row">
+      <label><input id="toggle" type="checkbox" /> Enable header removal</label>
+    </div>
+    <p class="hint">
+      <p>Open multiple URLs in new tabs with a single click. This extention removes X-Frame-Options and csp headers to allow embedding of any URL in an iframe. (User Responisibly - Iframe Unlocker (Local))</p>
+      When enabled, removes <code>X-Frame-Options</code> and <code>Content-Security-Policy</code> on iframe responses.
+    </p>
+    <button id="reload">Reload current tab</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
